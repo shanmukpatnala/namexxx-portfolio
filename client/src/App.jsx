@@ -66,6 +66,7 @@ const Typing = ({words, speed=80, hold=5000})=>{
 }
 
 export default function App(){
+  const [navOpen, setNavOpen] = useState(false)
   const shortName = 'Shanmuka Patnala'
   const phone = '9505510317'
   const whatsapp = 'https://wa.me/919505510317'
@@ -129,6 +130,14 @@ export default function App(){
         {name:'Adaptability',level:90},
       ],
     },
+  ]
+  const navItems = [
+    {href:'#hero', label:'Home'},
+    {href:'#about', label:'About'},
+    {href:'#skills', label:'Skills'},
+    {href:'#projects', label:'Projects'},
+    {href:'#education', label:'Education'},
+    {href:'#contact', label:'Contact'},
   ]
   const canvasRef = useRef(null)
 
@@ -204,7 +213,25 @@ export default function App(){
       <header className="nav-wrap">
         <nav className="nav container sticky">
           <a className="brand" href="#hero">{shortName}</a>
-          <ul className="nav-links"><li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul>
+          <button
+            className={`menu-toggle${navOpen ? ' is-open' : ''}`}
+            type="button"
+            aria-label="Toggle navigation"
+            aria-expanded={navOpen}
+            aria-controls="primary-navigation"
+            onClick={()=>setNavOpen(open=>!open)}
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul id="primary-navigation" className={`nav-links${navOpen ? ' is-open' : ''}`}>
+            {navItems.map(item=>(
+              <li key={item.href}>
+                <a href={item.href} onClick={()=>setNavOpen(false)}>{item.label}</a>
+              </li>
+            ))}
+          </ul>
         </nav>
       </header>
 
