@@ -300,25 +300,17 @@ export default function App(){
             {skillGroups.map(group => (
               <div className="skill-card card glass detailed-skill-card" key={group.title}>
                 <h4>{group.title}</h4>
-                <div className="skill-list" aria-label={`${group.title} progress`}>
+                <div className="skill-list" aria-label={group.title}>
                   {group.skills.map(skill => (
                     <div className="skill-row" key={skill.name}>
                       <div className="skill-head">
                         <span className="skill-name">{skill.name}</span>
-                        <span className="skill-value">{skill.level}%</span>
-                      </div>
-                      <div className="skill-progress" aria-hidden="true">
-                        <span style={{'--w':`${skill.level}%`}}></span>
                       </div>
                     </div>
                   ))}
                 </div>
               </div>
             ))}
-            <div className="skill-card card glass"><h4>Frontend</h4><div className="tags">HTML5 • CSS3 • JavaScript • React • Tailwind • Bootstrap</div><div className="progress"><span style={{'--w':'90%'}}>90%</span></div></div>
-            <div className="skill-card card glass"><h4>Backend</h4><div className="tags">Java • Spring Boot • Node.js • Express</div><div className="progress"><span style={{'--w':'80%'}}>80%</span></div></div>
-            <div className="skill-card card glass"><h4>Database</h4><div className="tags">MySQL • MongoDB</div><div className="progress"><span style={{'--w':'75%'}}>75%</span></div></div>
-            <div className="skill-card card glass"><h4>Tools &amp; Other</h4><div className="tags">Git • GitHub • REST APIs • VS Code • OOP • Problem Solving</div><div className="progress"><span style={{'--w':'85%'}}>85%</span></div></div>
           </div>
         </section>
 
@@ -415,7 +407,7 @@ export default function App(){
               <label><span className="label-text"><Icon name="message"/>Message</span><textarea name="message" rows={5} required/></label>
               <div className="form-ctas"><button className="btn primary" type="submit"><Icon name="send"/>Send Message</button></div>
             </form>
-            <div className="contact-info card glass"><h3>Get in touch</h3><p><Icon name="email"/><span>Email:</span><a href={`mailto:${email}`}>{email}</a></p><p><Icon name="phone"/><span>Phone:</span><a href={`tel:${phone}`}>{phone}</a></p><p><Icon name="whatsapp"/><span>WhatsApp:</span><a href={whatsapp} target="_blank" rel="noreferrer">{phone}</a></p><p><Icon name="linkedin"/><span>LinkedIn:</span><a href={linkedin} target="_blank" rel="noreferrer">shanmuka-patnala</a></p><p><Icon name="github"/><span>GitHub:</span><a href={github} target="_blank" rel="noreferrer">shanmukpatnala</a></p></div>
+            <div className="contact-info card glass"><h3>Get in touch</h3><p><Icon name="email"/><span>Email:</span><a href={`mailto:${email}`}>{email}</a></p><p><Icon name="phone"/><span>Phone:</span><a href={`tel:${phone}`}>{phone}</a></p><p><Icon name="whatsapp"/><span>WhatsApp:</span><a href={whatsapp} target="_blank" rel="noreferrer">{phone}</a></p><p><Icon name="linkedin"/><span>LinkedIn:</span><a href={linkedin} target="_blank" rel="noreferrer">shanmuka-patnala</a></p></div>
           </div>
         </section>
       </main>
