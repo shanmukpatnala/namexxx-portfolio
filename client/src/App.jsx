@@ -81,7 +81,7 @@ export default function App(){
   const profileImage = './profile.jpeg'
   const fallbackImage = 'https://via.placeholder.com/140x140.png?text=Photo'
   const targetRoles = ['AI Enthusiast','Machine Learning Engineer','Frontend Developer','Software Developer','Full Stack Developer','Mobile App Developer','QA Engineer','React Native Developer']
-  const words = ["I'm an AI Enthusiast","I'm an Machine Learning Engineer","I'm an Frontend Developer","I'm an Software Developer","I'm an Full Stack Developer","I'm an Mobile App Developer","I'm an QA Engineer","I'm an React Native Developer"]
+  const words = ["I'm a Full Stack Developer","I'm building practical web and AI projects"]
   const skillGroups = [
     {
       title:'AI & Data',
